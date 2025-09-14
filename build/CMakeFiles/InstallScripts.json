@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/peifeng/coding/projects/cmake_learn/build/cmake_install.cmake",
+		"/Users/peifeng/coding/projects/cmake_learn/build/math_lib/cmake_install.cmake",
+		"/Users/peifeng/coding/projects/cmake_learn/build/main_app/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,8 @@
+/Users/peifeng/coding/projects/cmake_learn/build/CMakeFiles/edit_cache.dir
+/Users/peifeng/coding/projects/cmake_learn/build/CMakeFiles/rebuild_cache.dir
+/Users/peifeng/coding/projects/cmake_learn/build/math_lib/CMakeFiles/math_lib.dir
+/Users/peifeng/coding/projects/cmake_learn/build/math_lib/CMakeFiles/edit_cache.dir
+/Users/peifeng/coding/projects/cmake_learn/build/math_lib/CMakeFiles/rebuild_cache.dir
+/Users/peifeng/coding/projects/cmake_learn/build/main_app/CMakeFiles/main_app.dir
+/Users/peifeng/coding/projects/cmake_learn/build/main_app/CMakeFiles/edit_cache.dir
+/Users/peifeng/coding/projects/cmake_learn/build/main_app/CMakeFiles/rebuild_cache.dir
